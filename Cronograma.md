@@ -1,1 +1,1 @@
-![](https://aprender.ead.unb.br/pluginfile.php/309446/mod_label/intro/HorarioFacil.png)
+![](https://dc718.4shared.com/img/iAzYNNrYei/s23/15c411a6d70/HorarioFacil)
